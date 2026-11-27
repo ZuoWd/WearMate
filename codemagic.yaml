@@ -21,7 +21,7 @@ workflows:
         XCODE_SCHEME: "WearMate"
         APP_STORE_APPLE_ID: 6838972756
 
-      # 项目 objectVersion = 110，需要 Xcode 27 及以上
+      # 工程为 objectVersion 77 格式，Xcode 16 及以上均可构建
       xcode: latest
 
     scripts:
